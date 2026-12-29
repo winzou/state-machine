@@ -81,7 +81,7 @@ $config = array(
 );
 ```
 
-So, in the previous example, the graph has 6 possible states, and those can be achieved by applying some transitions to the object. For example, when creating a new `DomainObject`, you would apply the 'create' transition to the object, and after that the state of it would become *pending*.
+The graph defines four states: `checkout`, `pending`, `confirmed`, and `cancelled`. For example, applying the `create` transition to a `DomainObject` in the `checkout` state changes its state to `pending`.
 
 ### Using the state machine
 
